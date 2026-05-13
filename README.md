@@ -16,7 +16,7 @@ Muitos projetos de ML começam e terminam dentro de um único Jupyter Notebook. 
 
 ### 🏗️ Estrutura do Projeto
 
-├── data/
+'''├── data/
 │   ├── raw/            # Dados originais (nunca editados)
 │   └── processed/      # Dados prontos para o modelo
 ├── models/             # Artefatos binários (.pkl, .h5, etc.)
@@ -28,6 +28,7 @@ Muitos projetos de ML começam e terminam dentro de um único Jupyter Notebook. 
 │   └── predict.py      # Lógica de inferência
 ├── tests/              # Testes para garantir a integridade dos dados
 └── config.yaml         # Onde a mágica (parâmetros) acontece
+'''
 
 ### ⚙️ Como Utilizar
 
