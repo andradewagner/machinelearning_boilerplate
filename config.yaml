@@ -1,0 +1,33 @@
+# Project Metadata
+project_name: "customer_churn_prediction"
+experiment_name: "baseline_random_forest"
+
+# Data Configuration
+dataset:
+  train_path: "data/train.csv"
+  test_path: "data/test.csv"
+  target_column: "churn"
+  test_size: 0.2
+  random_state: 42
+
+# Model Hyperparameters
+model:
+  type: "RandomForestClassifier"
+  parameters:
+    n_estimators: 100
+    max_depth: 10
+    min_samples_split: 2
+    criterion: "gini"
+
+# Training Settings
+training:
+  learning_rate: 0.001
+  batch_size: 32
+  epochs: 50
+  optimizer: "Adam"
+
+# Output and Logging
+outputs:
+  model_dir: "models/checkpoints/"
+  log_dir: "logs/fits/"
+  metrics: ["accuracy", "f1_score", "precision"]
