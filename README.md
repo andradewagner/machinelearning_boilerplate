@@ -16,7 +16,8 @@ Many ML projects start and end within a single Jupyter Notebook. This boilerplat
 
 ### 🏗️ Project Structure
 
-```├── data/
+```
+├── data/
 │   ├── raw/            # Original data (immutable)
 │   └── processed/      # Cleaned data ready for modeling
 ├── models/             # Binary artifacts (.pkl, .h5, etc.)
