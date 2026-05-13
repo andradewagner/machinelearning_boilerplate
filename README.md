@@ -1,48 +1,49 @@
 ### 🚀 Machine Learning Project Boilerplate
 
-Este repositório contém uma estrutura padronizada e modular para projetos de Machine Learning. O objetivo é reduzir o tempo de configuração inicial e garantir que o código seja escalável, testável e fácil de levar para produção.
+This repository provides a standardized and modular structure for Machine Learning projects. It is designed to minimize initial setup time and ensure that your code is scalable, testable, and production-ready.
 
-### 💡 Por que usar este boilerplate?
+### 💡 Why use this boilerplate?
 
-Muitos projetos de ML começam e terminam dentro de um único Jupyter Notebook. Este boilerplate força a separação de preocupações, facilitando a colaboração e o deploy.
+Many ML projects start and end within a single Jupyter Notebook. This boilerplate enforces separation of concerns, making collaboration and deployment much smoother.
 
-    Imutabilidade de Dados: Divisão clara entre dados brutos e processados.
+    Data Immutability: Clear distinction between raw and processed data.
 
-    Modularidade: O pipeline é quebrado em etapas lógicas (ingest, preprocess, train).
+    Modularity: The pipeline is broken down into logical steps (ingest, preprocess, train).
 
-    Configuração Centralizada: Nada de hiperparâmetros "hardcoded" no meio do código; tudo fica no config.yaml.
+    Centralized Configuration: No more hardcoded hyperparameters; everything is managed via config.yaml.
 
-    Production-Ready: Estrutura pronta para ser empacotada ou servida via API.
+    Production-Ready: A structure built to be easily packaged or served via an API.
 
-### 🏗️ Estrutura do Projeto
+### 🏗️ Project Structure
 
 ```├── data/
-│   ├── raw/            # Dados originais (nunca editados)
-│   └── processed/      # Dados prontos para o modelo
-├── models/             # Artefatos binários (.pkl, .h5, etc.)
-├── notebooks/          # Exploração (EDA) e prototipagem rápida
-├── src/                # O "coração" do projeto
-│   ├── ingest.py       # Extração de dados (SQL, CSV, APIs)
-│   ├── preprocess.py   # Feature engineering e limpeza
-│   ├── train.py        # Script de treino e validação
-│   └── predict.py      # Lógica de inferência
-├── tests/              # Testes para garantir a integridade dos dados
-└── config.yaml         # Onde a mágica (parâmetros) acontece
+│   ├── raw/            # Original data (immutable)
+│   └── processed/      # Cleaned data ready for modeling
+├── models/             # Binary artifacts (.pkl, .h5, etc.)
+├── notebooks/          # Exploratory Data Analysis (EDA) and prototyping
+├── src/                # Core logic
+│   ├── ingest.py       # Data extraction (SQL, CSV, APIs)
+│   ├── preprocess.py   # Feature engineering and cleaning
+│   ├── train.py        # Training and validation script
+│   └── predict.py      # Inference logic
+├── tests/              # Unit tests to ensure data and model integrity
+└── config.yaml         # Configuration file (hyperparameters and paths)
 ```
 
-### ⚙️ Como Utilizar
+### ⚙️ Getting Started
 
-    Instale as dependências:
+    Install dependencies:
     Bash
 
     pip install -r requirements.txt
 
-    Configure o projeto: Altere o config.yaml para definir caminhos de pastas e parâmetros do modelo.
+    Configure the project:
+    Edit config.yaml to define your data paths and model parameters.
 
-    Execute o Pipeline:
+    Run the Pipeline:
 
-        Para processar: python src/preprocess.py
+        Preprocessing: python src/preprocess.py
 
-        Para treinar: python src/train.py
+        Training: python src/train.py
 
-        Para prever: python src/predict.py --input data/sample.csv
+        Inference: python src/predict.py --input data/sample.csv
